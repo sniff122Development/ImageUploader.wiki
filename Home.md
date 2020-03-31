@@ -2,7 +2,7 @@ Welcome to the ImageUploader wiki!
 
 # Contents
 
-* API Endpoints
+* [API Endpoints](API-Endpoints)
     * General
     * Admin
 * Discord Bot
