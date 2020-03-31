@@ -1,2 +1,0 @@
-# Discord Bot General Information
-The Discord bot uses the [discord.py](https://github.com/Rapptz/discord.py) API wrapper for communicating to Discord's API. This provides a simple and easy way to create commands and handle events from Discord. 
