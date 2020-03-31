@@ -3,7 +3,7 @@
 ##  `/api/admin/files` - `GET` - List all files uploaded
 ### Headers
 * `username` - The username for admin authentication set in configuration
-* 'password' - The password for admin authentication set in configuration
+* `password` - The password for admin authentication set in configuration
 ### Body
 * N/A
 ### Response (JSON)
@@ -16,7 +16,7 @@
 ## `/api/admin/upload` - `POST` - Upload a file with a custom name
 ### Headers
 * `username` - The username for admin authentication set in configuration
-* 'password' - The password for admin authentication set in configuration
+* `password` - The password for admin authentication set in configuration
 * `Auth` - The API key for the uploaded file
 * `filename` - The filename to save the file as
 ### Body (multipart/form-data)
@@ -26,12 +26,12 @@
 * `Message` - Further information about `Status` (STR)
 * `FileLink` - The link to the uploaded file
 
-
+** **
 
 ## `/api/admin/delete` - `DELETE` - Deletes an uploaded file
 ### Headers
 * `username` - The username for admin authentication set in configuration
-* 'password' - The password for admin authentication set in configuration
+* `password` - The password for admin authentication set in configuration
 * `Auth` - The API key for authorization
 ### Body ()
 * N/A
