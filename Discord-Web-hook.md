@@ -1,1 +1,2 @@
 # Discord Web-hook
+ImageUploader has the ability to send a message to a discord channel when an image is uploaded through the website, another application (like shareX or MagicCap) or the admin web interface. This needs to be configured before use, please see [Configuring Web-hooks](Configuring-Web-hooks) to configure this.
