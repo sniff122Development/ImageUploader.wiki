@@ -11,6 +11,8 @@
 * `Message` - Further information about `Status` (STR)
 * `files` - An array of the filenames of all uploaded files
 
+
+
 ## `/api/admin/upload` - `POST` - Upload a file with a custom name
 ### Headers
 * `username` - The username for admin authentication set in configuration
@@ -24,6 +26,8 @@
 * `Message` - Further information about `Status` (STR)
 * `FileLink` - The link to the uploaded file
 
+
+
 ## `/api/admin/delete` - `DELETE` - Deletes an uploaded file
 ### Headers
 * `username` - The username for admin authentication set in configuration
@@ -34,6 +38,8 @@
 ### Response (JSON)
 * `Status` - The response HTTP status (INT)
 * `Message` - Further information about `Status` (STR)
+
+
 
 ## `/api/admin/rename` - `PUT` - Rename an uploaded file
 ### Headers
