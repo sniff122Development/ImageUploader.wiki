@@ -3,8 +3,8 @@ Welcome to the ImageUploader wiki!
 # Contents
 
 * [API Endpoints](API-Endpoints)
-    * [General](Genera-API-Endpoints)
-    * Admin
+    * [General](General-API-Endpoints)
+    * [Admin](Admin-API-Endpoints)
 * Discord Bot
     * General Information
     * Commands
