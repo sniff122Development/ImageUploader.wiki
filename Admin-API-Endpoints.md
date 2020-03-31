@@ -1,6 +1,6 @@
 # Admin API Endpoints
 
-##  `/api/admin/files` - `GET` - List all files uploaded
+#  `/api/admin/files` - `GET` - List all files uploaded
 ### Headers
 * `username` - The username for admin authentication set in configuration
 * `password` - The password for admin authentication set in configuration
@@ -11,9 +11,7 @@
 * `Message` - Further information about `Status` (STR)
 * `files` - An array of the filenames of all uploaded files
 
-
-
-## `/api/admin/upload` - `POST` - Upload a file with a custom name
+# `/api/admin/upload` - `POST` - Upload a file with a custom name
 ### Headers
 * `username` - The username for admin authentication set in configuration
 * `password` - The password for admin authentication set in configuration
@@ -26,9 +24,7 @@
 * `Message` - Further information about `Status` (STR)
 * `FileLink` - The link to the uploaded file
 
-** **
-
-## `/api/admin/delete` - `DELETE` - Deletes an uploaded file
+# `/api/admin/delete` - `DELETE` - Deletes an uploaded file
 ### Headers
 * `username` - The username for admin authentication set in configuration
 * `password` - The password for admin authentication set in configuration
