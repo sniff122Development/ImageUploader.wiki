@@ -11,4 +11,4 @@ Welcome to the ImageUploader wiki!
 * [Configuration](Configuration)
     * [Web Server](Configuring-Web-Server)
     * [Discord Bot](Configuring-Discord-Bot)
-        * [Web-hook](Configuring-Discord-Web-hook)
+        * [Web-hook](Configuring-Discord-Bot#webhook)
