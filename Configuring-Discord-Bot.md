@@ -29,11 +29,13 @@ This defines the prefix for Discord bot commands
 This defines the "watching" status of the bot
 ## `owner`
 This defines the owner information for the bot
-## `upload_directory`
-This defines the directory to store the uploaded files
-## `admin_auth`
-This defines the credentials used for the web admin interface
-* `username`
-    * This defines the username to use for the HTTP authentication
-* `password`
-    * This defines the password to use for the HTTP authentication 
+    * `id` - Defines the bot owner ID
+    * `username` - Defines the bot owner username
+## `AuthUsers`
+This defines the users authorized to use discord bot commands
+## `Webhook`
+This defines the Configuration for the web-hook for sending uploaded images to a discord channel
+    * `url` - This is the URL for the web-hook, please see [here](https://support.discordapp.com/hc/en-us/articles/228383668-Intro-to-Webhooks) for instructions on creating a web-hook.
+    * `avatar_url` - This is the avatar URL of the web-hook, can be any image URL
+## `Enabled`
+This enables or disables the bot functionality and also disables the web-hook functionality
