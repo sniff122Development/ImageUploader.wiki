@@ -50,3 +50,15 @@
 * `Status` - The response HTTP status (INT)
 * `Message` - Further information about `Status` (STR)
 * `NewLink` - The new link for the file
+
+## `/api/admin/newkey` - `GET` - Rename an uploaded file
+### Headers
+* `username` - The username for admin authentication set in configuration
+* 'password' - The password for admin authentication set in configuration
+* `name` - The name to associate with the API key
+### Body ()
+* N/A
+### Response (JSON)
+* `Status` - The response HTTP status (INT)
+* `Message` - Further information about `Status` (STR)
+* `newkey` - The freshly generated API key
