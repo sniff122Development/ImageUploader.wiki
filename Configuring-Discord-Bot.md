@@ -21,21 +21,23 @@ The flask web server configuration will look something like
 ```
 in Config.json. Here you can set the bot token, prefix, status, owner ID and username, users that are permitted to run commands, webhook information and whether the bot is enabled or not.
 
-## `token`
+## `token` - String
 This defines the Discord bot token to login to Discord with
-## `prefix`
+## `prefix` - String
 This defines the prefix for Discord bot commands
-## `playingstatus`
+## `playingstatus` - String
 This defines the "watching" status of the bot
 ## `owner`
 This defines the owner information for the bot
 * `id` - Defines the bot owner ID
 * `username` - Defines the bot owner username
-## `AuthUsers`
+## `AuthUsers` - List of Integers
 This defines the users authorized to use discord bot commands
-## `Webhook`
+## `Webhook` -
 This defines the Configuration for the web-hook for sending uploaded images to a discord channel
-* `url` - This is the URL for the web-hook, please see [here](https://support.discordapp.com/hc/en-us/articles/228383668-Intro-to-Webhooks) for instructions on creating a web-hook.
-* `avatar_url` - This is the avatar URL of the web-hook, can be any image URL
-## `Enabled`
+* `url` - String
+This is the URL for the web-hook, please see [here](https://support.discordapp.com/hc/en-us/articles/228383668-Intro-to-Webhooks) for instructions on creating a web-hook.
+* `avatar_url` - String
+This is the avatar URL of the web-hook, can be any image URL
+## `Enabled` - String
 This enables or disables the bot functionality and also disables the web-hook functionality
