@@ -9,7 +9,7 @@ Welcome to the ImageUploader wiki!
     * [Commands](Discord-Bot-Commands)
     * [Web-hook for new uploads](Discord-Web-hook)
 * [Configuration](Configuration)
-    * [Setup][Setup]
+    * [Setup](Setup)
     * [Web Server](Configuring-Web-Server)
     * [Discord Bot](Configuring-Discord-Bot)
         * [Web-hook](Configuring-Discord-Bot#webhook)
