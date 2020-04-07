@@ -1,3 +1,5 @@
+# [Setup](Setup)
+Initial Setup
 #  [Web Server](Configuring-Web-Server)
 Configuring the flask web server
 #  [Discord Bot](Configuring-Discord-Bot)
